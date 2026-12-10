@@ -12,7 +12,7 @@ export default function NavBar() {
   const toolTipContent = (
     <div>
       <p>Version: {appVersion}</p>
-      <p>Last Updated: 11/04/2023</p> {/* TODO remove the hard code */}
+      <p>Last Updated: 10/12/2026</p> {/* TODO remove the hard code */}
       <p>Deployed On: Google Cloud Platform In {data?.region}</p>{" "}
       {/* TODO remove the hard code */}
     </div>
